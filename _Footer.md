@@ -1,0 +1,1 @@
+**PlayerDoll26** — Universal JAR for Paper, Purpur, Spigot & Folia | [v4.0.0 (MC 26.1–26.4.1, Java 25+)](https://github.com/gago-git/PlayerDoll26/releases/tag/v4.0.0) | [v3.1.0 (MC 1.21.0–1.21.11, Java 21+)](https://github.com/gago-git/PlayerDoll26/releases/tag/v3.1.0) | [Issues](https://github.com/gago-git/PlayerDoll26/issues)
